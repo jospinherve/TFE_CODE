@@ -1,0 +1,29 @@
+{
+  "sustain": {
+    "feature_set": "CORE_5",
+    "features": [
+      "NP3TOT",
+      "NP1RTOT",
+      "MCATOT",
+      "STAI_TOTAL",
+      "MSEADLG"
+    ],
+    "n_subtypes": 5,
+    "z_thresholds": [
+      1,
+      2
+    ],
+    "cov_type": "diag"
+  },
+  "flow": {
+    "label": "L4_H512_inv_film",
+    "n_layers": 4,
+    "hidden_dim": 512,
+    "use_inv1x1": true,
+    "use_film": true,
+    "weight_decay": 1e-05,
+    "n_params": 2228380,
+    "best_val_nll_100ep": 8.077477779794247
+  },
+  "exploration_date": "2026-02-28T12:48:12.456648"
+}

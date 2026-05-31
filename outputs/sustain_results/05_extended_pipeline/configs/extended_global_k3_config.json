@@ -1,0 +1,85 @@
+{
+  "n_subtypes": 3,
+  "z_thresholds": [
+    1,
+    2,
+    3
+  ],
+  "biomarkers": [
+    "NP3TOT",
+    "NP2PTOT",
+    "NP1RTOT",
+    "MSEADLG",
+    "MCATOT",
+    "SDMTOTAL",
+    "STAI_TOTAL",
+    "PTCGBOTH"
+  ],
+  "biomarker_directions": {
+    "NP3TOT": "increasing",
+    "NP2PTOT": "increasing",
+    "NP1RTOT": "increasing",
+    "MSEADLG": "decreasing",
+    "MCATOT": "decreasing",
+    "SDMTOTAL": "decreasing",
+    "STAI_TOTAL": "increasing",
+    "PTCGBOTH": "increasing"
+  },
+  "n_subjects": 885,
+  "reference_visit": "V04",
+  "data_source": "result_4_wide_format.csv",
+  "bic": -132196.51233313204,
+  "aic": -136857.67469936976,
+  "subtype_distribution": {
+    "subtype_1": 195,
+    "subtype_2": 540,
+    "subtype_3": 150
+  },
+  "subtype_stats": {
+    "subtype_1": {
+      "n_subjects": 195,
+      "mean_stage": 2.5641025641025643,
+      "std_stage": 1.7185991879922977,
+      "progression_order": [
+        "NP1RTOT",
+        "NP3TOT",
+        "NP2PTOT",
+        "SDMTOTAL",
+        "PTCGBOTH",
+        "STAI_TOTAL",
+        "MCATOT",
+        "MSEADLG"
+      ]
+    },
+    "subtype_2": {
+      "n_subjects": 540,
+      "mean_stage": 0.6055555555555555,
+      "std_stage": 1.068906791256872,
+      "progression_order": [
+        "STAI_TOTAL",
+        "PTCGBOTH",
+        "MCATOT",
+        "SDMTOTAL",
+        "NP2PTOT",
+        "NP3TOT",
+        "NP1RTOT",
+        "MSEADLG"
+      ]
+    },
+    "subtype_3": {
+      "n_subjects": 150,
+      "mean_stage": 4.5,
+      "std_stage": 3.52845575287547,
+      "progression_order": [
+        "MSEADLG",
+        "NP2PTOT",
+        "MCATOT",
+        "SDMTOTAL",
+        "NP1RTOT",
+        "NP3TOT",
+        "PTCGBOTH",
+        "STAI_TOTAL"
+      ]
+    }
+  }
+}

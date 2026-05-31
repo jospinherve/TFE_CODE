@@ -1,0 +1,101 @@
+{
+  "n_subtypes": 4,
+  "z_thresholds": [
+    1,
+    2,
+    3
+  ],
+  "biomarkers": [
+    "NP3TOT",
+    "NP2PTOT",
+    "NP1RTOT",
+    "MSEADLG",
+    "MCATOT",
+    "SDMTOTAL",
+    "STAI_TOTAL",
+    "PTCGBOTH"
+  ],
+  "biomarker_directions": {
+    "NP3TOT": "increasing",
+    "NP2PTOT": "increasing",
+    "NP1RTOT": "increasing",
+    "MSEADLG": "decreasing",
+    "MCATOT": "decreasing",
+    "SDMTOTAL": "decreasing",
+    "STAI_TOTAL": "increasing",
+    "PTCGBOTH": "increasing"
+  },
+  "n_subjects": 885,
+  "reference_visit": "V04",
+  "data_source": "result_4_wide_format.csv",
+  "bic": -137557.64149023488,
+  "aic": -143774.11984110018,
+  "subtype_distribution": {
+    "subtype_1": 83,
+    "subtype_2": 625,
+    "subtype_3": 58,
+    "subtype_4": 119
+  },
+  "subtype_stats": {
+    "subtype_1": {
+      "n_subjects": 83,
+      "mean_stage": 4.951807228915663,
+      "std_stage": 2.763373241833734,
+      "progression_order": [
+        "PTCGBOTH",
+        "MCATOT",
+        "SDMTOTAL",
+        "MSEADLG",
+        "NP1RTOT",
+        "NP2PTOT",
+        "STAI_TOTAL",
+        "NP3TOT"
+      ]
+    },
+    "subtype_2": {
+      "n_subjects": 625,
+      "mean_stage": 0.6304,
+      "std_stage": 0.8832869522414559,
+      "progression_order": [
+        "STAI_TOTAL",
+        "NP3TOT",
+        "MCATOT",
+        "SDMTOTAL",
+        "MSEADLG",
+        "NP2PTOT",
+        "PTCGBOTH",
+        "NP1RTOT"
+      ]
+    },
+    "subtype_3": {
+      "n_subjects": 58,
+      "mean_stage": 6.120689655172414,
+      "std_stage": 3.4644877523877478,
+      "progression_order": [
+        "MSEADLG",
+        "NP2PTOT",
+        "MCATOT",
+        "SDMTOTAL",
+        "NP3TOT",
+        "NP1RTOT",
+        "STAI_TOTAL",
+        "PTCGBOTH"
+      ]
+    },
+    "subtype_4": {
+      "n_subjects": 119,
+      "mean_stage": 2.8739495798319328,
+      "std_stage": 1.6426798245127283,
+      "progression_order": [
+        "NP1RTOT",
+        "NP2PTOT",
+        "MSEADLG",
+        "NP3TOT",
+        "SDMTOTAL",
+        "MCATOT",
+        "STAI_TOTAL",
+        "PTCGBOTH"
+      ]
+    }
+  }
+}
