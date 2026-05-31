@@ -64,10 +64,7 @@ Contribuer
 - Ouvrez une issue pour proposer des améliorations ou signaler des bugs.
 - Soumettez des pull requests claires et ciblées.
 
-Licence
--------
-Proposez une licence (par défaut : MIT) ou précisez la licence souhaitée dans le dépôt.
 
 Contact
 -------
-Pour toute question, ajoutez une issue ou contactez l'auteur du projet.
+Pour toute question, ajoutez une issue ou contactez l'auteur du projet (teubouherve1@gmail.com).
